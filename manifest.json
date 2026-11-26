@@ -1,0 +1,26 @@
+{
+  "name": "VCS Plan 2027",
+  "short_name": "VCS 2027",
+  "description": "Visit and Communication Safety Plan 2027",
+  "id": "/VCS-Plan-2027/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#072847",
+  "theme_color": "#072847",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

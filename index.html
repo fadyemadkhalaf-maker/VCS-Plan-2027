@@ -10879,5 +10879,18 @@ if (typeof window !== 'undefined') {
 
 </script>
 
+
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('./sw.js').then(reg => {
+          console.log('VCS ServiceWorker registered successfully:', reg.scope);
+        }).catch(err => {
+          console.log('SW reg error:', err);
+        });
+      });
+    }
+  </script>
+
 </body>
 </html>
